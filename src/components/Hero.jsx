@@ -11,6 +11,7 @@ const Hero = () => {
     "Full-Stack Web Developer",
     "Junior 2D Animator",
     "Video Editor",
+    "AI NLP Integration"
   ];
 
   const [titleIndex, setTitleIndex] = useState(0);
@@ -21,6 +22,7 @@ const Hero = () => {
     }, 3000); // Change text every 3 seconds
 
     return () => clearInterval(interval);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const particlesInit = useCallback(async (engine) => {
@@ -169,7 +171,7 @@ const Hero = () => {
               <ArrowRight size={18} />
             </a>
             <a
-              href="https://github.com/FuzzMam66"
+              href="https://github.com/imammsu"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-3.5 bg-white/[0.02] hover:bg-white/[0.08] text-slate-200 rounded-full transition-all border border-white/10 hover:border-white/20 text-sm font-semibold hover:-translate-y-0.5"

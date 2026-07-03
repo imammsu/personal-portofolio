@@ -16,7 +16,7 @@ const Portfolio = () => {
       title: 'Es Teh Kasir Dashboard',
       category: 'Web Development',
       description: 'A comprehensive admin dashboard for cashiers to manage products, inventory, and real-time sales analytics.',
-      image: '/public/esteh.png',
+      image: '/esteh.png',
       tags: ['React', 'Node.js', 'Express.js', 'MySQL', 'Tailwind'],
       link: 'https://es-teh-dashboard-fuzzmam66802-1t1jr17s.leapcell.dev'
     },
@@ -25,7 +25,7 @@ const Portfolio = () => {
       title: 'Toilet Umum',
       category: '2D Animation',
       description: 'A creative 3-minute narrative 2D short film exploring unique storytelling through visual character animation.',
-      image: '/public/toilet.png',
+      image: '/toilet.png',
       tags: ['Adobe Animate', 'Premiere Pro', 'Clip Studio Paint'],
       link: 'https://drive.google.com/file/d/15_g9gmfI3H2iD6i3EzCk0LPzCdhEP3or/view?usp=sharing'
     },
@@ -34,7 +34,7 @@ const Portfolio = () => {
       title: 'ADAGUNA: Dashboard Monitoring Cuaca',
       category: 'UI/UX',
       description: 'A high-fidelity user interface design focused on data visualization for real-time weather monitoring systems.',
-      image: '/public/adaguna.png',
+      image: '/adaguna.png',
       tags: ['Figma'],
       link: 'https://www.figma.com/proto/xzMqBFfULhB25DppRdXL7W/Untitled?node-id=4-1163&p=f&t=ixfXacYXOd1sQm3r-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A1163&show-proto-sidebar=1#'
     },
@@ -43,8 +43,8 @@ const Portfolio = () => {
       title: 'Portalis Web: Event Creator Web',
       category: 'Web Development',
       description: 'A platform for creators to organize, manage, and promote events.',
-      image: '/public/portalis.png',
-      tags: ['Laravel', 'ProstgreSQL', 'Tailwind'],
+      image: '/portalis.png',
+      tags: ['Laravel', 'PostgreSQL', 'Tailwind'],
       link: 'https://portalisweb.vercel.app/'
     },
     {
@@ -52,7 +52,7 @@ const Portfolio = () => {
       title: 'Video Penyambutan Maba PKKMB FT UNY 2025',
       category: 'Video Editing',
       description: 'Official welcoming video for new students of the Faculty of Engineering, UNY 2025.',
-      image: '/public/pkkmb.jpeg',
+      image: '/pkkmb.jpeg',
       tags: ['Premiere Pro', 'After Effects'],
       link: 'https://youtu.be/yrnFzgVy1JI?si=HBsOILEgTP1Je-UM#'
     },
@@ -61,7 +61,7 @@ const Portfolio = () => {
       title: 'To-Do List Web',
       category: 'Web Development',
       description: 'A functional task management app featuring local storage persistence',
-      image: '/public/todo.png',
+      image: '/todo.png',
       tags: ['HTML', 'CSS', 'JavaScript'],
       link: 'https://todo-list-1825.netlify.app/'
     },
@@ -70,7 +70,7 @@ const Portfolio = () => {
       title: 'Tune Memory Game Website',
       category: 'Web Development',
       description: 'An interactive browser-based memory game that challenges users to match patterns and sounds.',
-      image: '/public/tune.png',
+      image: '/tune.png',
       tags: ['HTML', 'CSS', 'JavaScript'],
       link: 'https://tune-memory-game.netlify.app'
     },
@@ -79,7 +79,7 @@ const Portfolio = () => {
       title: 'Notes Web',
       category: 'Web Development',
       description: 'A simple and responsive web application for creating, editing, and deleting personal digital notes.',
-      image: '/public/notes.png',
+      image: '/notes.png',
       tags: ['React', 'Tailwind'],
       link: 'https://notes-app-ten-snowy-21.vercel.app/'
     },
@@ -88,10 +88,28 @@ const Portfolio = () => {
       title: 'Bookshelf Web',
       category: 'Web Development',
       description: 'A digital library management system to organize reading lists, including "Finished" and "Unfinished" categories.',
-      image: '/public/bookshelf.png',
+      image: '/bookshelf.png',
       tags: ['HTML', 'CSS', 'JavaScript'],
       link: 'https://bookshelf-111.netlify.app/'
     },
+    {
+      id: 10,
+      title: 'Server Throughput Optimizer',
+      category: 'Web Development',
+      description: 'numerical analysis web app that uses cubic regression and the Newton-Raphson method to determine the optimal active connections for maximum server performance.',
+      image: '/server.png',
+      tags: ['HTML', 'CSS', 'JavaScript'],
+      link: 'https://optimasi-server-newton-rhapson.vercel.app/'
+    },
+    {
+      id: 11,
+      title: 'Rekomendasi Itinerary Wisata Yogyakarta Algoritma Greedy',
+      category: 'Web Development',
+      description: 'Web application that implements the Greedy ASP (Algorithm) to provide optimized tourist destination recommendations in Yogyakarta based on specific user preferences.',
+      image: '/server.png',
+      tags: ['React.js', 'CSS', 'JavaScript'],
+      link: 'https://rekomendasi-wisata.vercel.app/'
+    }
   ];
 
 

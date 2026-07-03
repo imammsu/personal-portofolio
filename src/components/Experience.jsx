@@ -65,19 +65,37 @@ const Experience = () => {
 
         {/* Linear Content Card */}
         <div className={`bg-white/[0.02] border border-white/5 p-8 rounded-2xl hover:border-white/10 hover:bg-white/[0.03] transition-all duration-300 md:w-[90%] ${isEducation ? 'ml-auto text-left md:text-right' : 'mr-auto text-left'}`}>
-          <div className={`flex flex-col gap-2 ${isEducation ? 'md:items-end' : 'items-start'}`}>
-            <span className="text-xs font-mono text-slate-500 tracking-wider">
-              {item.period}
-            </span>
-            <h4 className="text-xl font-bold text-slate-100 tracking-tight mt-1">
-              {item.role || item.degree}
-            </h4>
-            <p className="text-sm font-medium text-slate-400 mt-1 flex items-center gap-2">
-              <span className={`w-1.5 h-1.5 rounded-full ${isEducation ? 'bg-accent-500' : 'bg-primary-500'}`}></span>
-              {item.institution}
-            </p>
-          </div>
+  
+        {/* Label khusus mobile */}
+        <div className="md:hidden flex items-center gap-2 mb-2 text-xs font-semibold">
+          {isEducation ? (
+            <>
+              <GraduationCap size={14} className="text-accent-400" />
+              <span className="text-accent-400">Education</span>
+            </>
+          ) : (
+            <>
+              <Briefcase size={14} className="text-primary-400" />
+              <span className="text-primary-400">Experience</span>
+            </>
+          )}
         </div>
+
+        <div className={`flex flex-col gap-2 ${isEducation ? 'md:items-end' : 'items-start'}`}>
+          <span className="text-xs font-mono text-slate-500 tracking-wider">
+            {item.period}
+          </span>
+
+          <h4 className="text-xl font-bold text-slate-100 tracking-tight mt-1">
+            {item.role || item.degree}
+          </h4>
+
+          <p className="text-sm font-medium text-slate-400 mt-1 flex items-center gap-2">
+            <span className={`w-1.5 h-1.5 rounded-full ${isEducation ? 'bg-accent-500' : 'bg-primary-500'}`}></span>
+            {item.institution}
+          </p>
+        </div>
+      </div>
       </motion.div>
     );
   };

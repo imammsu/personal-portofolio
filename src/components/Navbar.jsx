@@ -26,7 +26,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
         {/* Subtle glowing text logo */}
         <a href="#home" className="text-xl font-semibold tracking-tight text-white hover:text-primary-500 transition-colors">
-          Mis<span className="text-primary-500">.</span>
+          Imam.su<span className="text-primary-500">.</span>
         </a>
 
         {/* Desktop Menu */}

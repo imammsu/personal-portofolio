@@ -12,8 +12,7 @@ const About = () => {
   ];
 
   const techStack = [
-    'React.js', 'MySQL', 'Node.js', 'Express.js', 'JavaScript', 
-    'Tailwind CSS', 'HTML', 'CSS', 'Hapi.js', 'Figma', 
+    'HTML', 'CSS', 'JavaScript', 'TypeScript', 'Python',  'Tailwind CSS', 'React.js', 'Node.js', 'Express.js', 'Hapi.js', 'Laravel', 'REST API',  'MySQL', 'PostgreSQL', 'Supabase', 'Vercel', 'Git', 'Hugging Face', 'IndoBERT', 'PyTorch', 'SpaCy', 'Google Colab' , 'OpenAI' , 'Figma', 
     'Adobe Animate', 'Premiere Pro'
   ];
 
